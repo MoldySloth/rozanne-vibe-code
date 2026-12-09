@@ -49,7 +49,7 @@ export default function Home() {
       <div className="mb-10 max-w-2xl">
         <p className="mb-3 text-sm font-semibold tracking-wide text-primary">YOUR NEXT IDEA STARTS HERE</p>
         <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">
-          A little inspiration goes a long way.
+          Turn your ideas into something real.
         </h1>
         <p className="mt-3 text-muted-foreground">
           Find the tools and ideas to take your next project from concept to creation.
